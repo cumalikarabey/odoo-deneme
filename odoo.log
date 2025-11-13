@@ -1,0 +1,142 @@
+2025-11-13 14:51:28,508 84764 INFO ? odoo: Odoo version 19.0 
+2025-11-13 14:51:28,508 84764 INFO ? odoo: Using configuration file at /Applications/Development/corpitall/odoo-deneme/odoo.conf 
+2025-11-13 14:51:28,508 84764 INFO ? odoo: addons paths: _NamespacePath(['/Applications/Development/corpitall/odoo-deneme/odoo/addons', '/Users/cumali/Library/Application Support/Odoo/addons/19.0', '/Applications/Development/corpitall/odoo-deneme/addons']) 
+2025-11-13 14:51:28,508 84764 INFO ? odoo: database: odoo@localhost:5432 
+2025-11-13 14:51:30,583 84764 WARNING ? odoo.service.server: 'watchdog' module not installed. Code autoreload feature is disabled 
+2025-11-13 14:52:18,818 88519 INFO ? odoo: Odoo version 19.0 
+2025-11-13 14:52:18,818 88519 INFO ? odoo: Using configuration file at /Applications/Development/corpitall/odoo-deneme/odoo.conf 
+2025-11-13 14:52:18,818 88519 INFO ? odoo: addons paths: _NamespacePath(['/Applications/Development/corpitall/odoo-deneme/odoo/addons', '/Users/cumali/Library/Application Support/Odoo/addons/19.0', '/Applications/Development/corpitall/odoo-deneme/addons']) 
+2025-11-13 14:52:18,818 88519 INFO ? odoo: database: odoo@localhost:5432 
+2025-11-13 14:52:19,048 88519 WARNING ? odoo.service.server: 'watchdog' module not installed. Code autoreload feature is disabled 
+2025-11-13 14:52:19,051 88519 INFO ? odoo.service.server: HTTP service (werkzeug) running on 1.0.0.127.in-addr.arpa:8069 
+2025-11-13 14:52:19,084 88519 INFO odoo_db odoo.modules.loading: loading 1 modules... 
+2025-11-13 14:52:19,086 88519 INFO odoo_db odoo.modules.loading: 1 modules loaded in 0.00s, 0 queries (+0 extra) 
+2025-11-13 14:52:19,110 88519 WARNING odoo_db odoo.modules.module_graph: module sale_extra_payment_terms: not installable, skipped 
+2025-11-13 14:52:19,117 88519 INFO odoo_db odoo.modules.loading: loading 55 modules... 
+2025-11-13 14:52:21,098 88519 INFO odoo_db odoo.modules.loading: 55 modules loaded in 1.98s, 0 queries (+0 extra) 
+2025-11-13 14:52:21,165 88519 ERROR odoo_db odoo.modules.loading: Some modules are not loaded, some dependencies or manifest may be missing: ['sale_extra_payment_terms'] 
+2025-11-13 14:52:21,165 88519 INFO odoo_db odoo.modules.loading: Modules loaded. 
+2025-11-13 14:52:21,194 88519 INFO odoo_db odoo.registry: Registry loaded in 2.132s 
+2025-11-13 14:52:26,392 88519 INFO odoo_db odoo.addons.base.models.ir_http: Generating routing map for key None 
+2025-11-13 14:52:26,439 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:26] "GET /websocket?version=19.0-2 HTTP/1.1" 101 - 6 0.014 0.042
+2025-11-13 14:52:26,484 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:26] "POST /bus/has_missed_notifications HTTP/1.1" 200 - 2 0.003 0.003
+2025-11-13 14:52:26,808 88519 INFO ? odoo.addons.bus.models.bus: Bus.loop listen imbus on db postgres 
+2025-11-13 14:52:42,034 88519 WARNING odoo_db odoo.addons.base.models.ir_qweb: Found deprecated directive @t-esc="title or 'Odoo'" in template 184. Replace by @t-out 
+2025-11-13 14:52:42,035 88519 WARNING odoo_db odoo.addons.base.models.ir_qweb: Found deprecated directive @t-esc='request.csrf_token(None)' in template 184. Replace by @t-out 
+2025-11-13 14:52:42,035 88519 WARNING odoo_db odoo.addons.base.models.ir_qweb: Found deprecated directive @t-esc='debug' in template 184. Replace by @t-out 
+2025-11-13 14:52:42,037 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:42] "GET /odoo/sales?debug=1 HTTP/1.1" 200 - 83 0.047 0.302
+2025-11-13 14:52:42,351 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:42] "GET /web/webclient/load_menus HTTP/1.1" 200 - 14 0.018 0.019
+2025-11-13 14:52:42,884 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:42] "GET /web/webclient/translations?hash=199e771f851f53c3045ab57d3c00b97e911b07e6&lang=en_US HTTP/1.1" 200 - 2 0.007 0.018
+2025-11-13 14:52:42,896 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:42] "GET /bus/websocket_worker_bundle?v=19.0-2 HTTP/1.1" 304 - 4 0.010 0.020
+2025-11-13 14:52:42,961 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:42] "GET /web/image?model=res.users&field=avatar_128&id=2 HTTP/1.1" 304 - 19 0.026 0.024
+2025-11-13 14:52:43,022 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:43] "GET /web/manifest.webmanifest HTTP/1.1" 200 - 10 0.052 0.022
+2025-11-13 14:52:43,050 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:43] "POST /mail/data HTTP/1.1" 200 - 31 0.099 0.023
+2025-11-13 14:52:43,057 88519 WARNING odoo_db odoo.addons.base.models.ir_ui_view: View sale_extra_payment_terms.view_order_form_inherit_extra_payment_terms: Full path [sale_extra_payment_terms/views/sale_order_views.xml] cannot be found. 
+2025-11-13 14:52:43,104 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:43] "GET /websocket?version=19.0-2 HTTP/1.1" 101 - 1 0.001 0.004
+2025-11-13 14:52:43,171 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:43] "POST /web/dataset/call_kw/sale.order/web_search_read#sale.order.web_search_read HTTP/1.1" 200 - 30 0.055 0.029
+2025-11-13 14:52:43,182 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:43] "POST /web/dataset/call_kw/res.currency/read#res.currency.read HTTP/1.1" 200 - 9 0.016 0.016
+2025-11-13 14:52:43,221 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:43] "GET /web/image/res.users/2/avatar_128 HTTP/1.1" 304 - 19 0.033 0.012
+2025-11-13 14:52:43,288 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:43] "POST /web/dataset/call_kw/sale.order/get_views#sale.order.get_views HTTP/1.1" 200 - 125 0.169 0.207
+2025-11-13 14:52:44,795 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:44] "GET /web/service-worker.js HTTP/1.1" 200 - 1 0.001 0.002
+2025-11-13 14:52:47,995 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:47] "POST /web/dataset/call_kw/sale.order/web_search_read#sale.order.web_search_read HTTP/1.1" 200 - 30 0.015 0.014
+2025-11-13 14:52:50,749 88519 WARNING odoo_db odoo.addons.base.models.ir_qweb: Found deprecated directive @t-esc="title or 'Odoo'" in template 184. Replace by @t-out 
+2025-11-13 14:52:50,749 88519 WARNING odoo_db odoo.addons.base.models.ir_qweb: Found deprecated directive @t-esc='request.csrf_token(None)' in template 184. Replace by @t-out 
+2025-11-13 14:52:50,749 88519 WARNING odoo_db odoo.addons.base.models.ir_qweb: Found deprecated directive @t-esc='debug' in template 184. Replace by @t-out 
+2025-11-13 14:52:50,752 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:50] "GET /odoo/sales?debug=1 HTTP/1.1" 200 - 62 0.024 0.336
+2025-11-13 14:52:50,839 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:50] "GET /web/webclient/load_menus HTTP/1.1" 200 - 1 0.002 0.007
+2025-11-13 14:52:50,965 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:50] "GET /web/webclient/translations?hash=2979d23d267007dde8d03c8e2f258c322efa46b4&lang=en_US HTTP/1.1" 200 - 1 0.001 0.003
+2025-11-13 14:52:50,983 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:50] "GET /bus/websocket_worker_bundle?v=19.0-2 HTTP/1.1" 304 - 4 0.002 0.006
+2025-11-13 14:52:51,043 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:51] "GET /web/manifest.webmanifest HTTP/1.1" 200 - 9 0.011 0.005
+2025-11-13 14:52:51,043 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:51] "GET /web/image?model=res.users&field=avatar_128&id=2 HTTP/1.1" 304 - 19 0.020 0.014
+2025-11-13 14:52:51,058 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:51] "POST /mail/data HTTP/1.1" 200 - 30 0.025 0.011
+2025-11-13 14:52:51,075 88519 WARNING odoo_db odoo.addons.base.models.ir_ui_view: View sale_extra_payment_terms.view_order_form_inherit_extra_payment_terms: Full path [sale_extra_payment_terms/views/sale_order_views.xml] cannot be found. 
+2025-11-13 14:52:51,118 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:51] "POST /web/dataset/call_kw/sale.order/web_search_read#sale.order.web_search_read HTTP/1.1" 200 - 30 0.040 0.029
+2025-11-13 14:52:51,131 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:51] "GET /websocket?version=19.0-2 HTTP/1.1" 101 - 1 0.002 0.013
+2025-11-13 14:52:51,138 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:51] "POST /web/dataset/call_kw/res.currency/read#res.currency.read HTTP/1.1" 200 - 9 0.006 0.012
+2025-11-13 14:52:51,200 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:51] "GET /web/image/res.users/2/avatar_128 HTTP/1.1" 304 - 19 0.034 0.013
+2025-11-13 14:52:51,222 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:51] "POST /web/dataset/call_kw/sale.order/get_views#sale.order.get_views HTTP/1.1" 200 - 65 0.057 0.151
+2025-11-13 14:52:52,906 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:52] "GET /web/service-worker.js HTTP/1.1" 200 - 1 0.015 0.113
+2025-11-13 14:52:53,002 88519 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:52:53] "POST /web/dataset/call_kw/sale.order/web_search_read#sale.order.web_search_read HTTP/1.1" 200 - 30 0.147 0.133
+2025-11-13 14:53:34,193 88519 INFO odoo_db odoo.service.server: Initiating shutdown 
+2025-11-13 14:53:34,193 88519 INFO odoo_db odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2025-11-13 14:53:34,456 88519 INFO odoo_db odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 6 connections  
+2025-11-13 14:54:18,743 96058 INFO ? odoo: Odoo version 19.0 
+2025-11-13 14:54:18,743 96058 INFO ? odoo: Using configuration file at /Applications/Development/corpitall/odoo-deneme/odoo.conf 
+2025-11-13 14:54:18,743 96058 INFO ? odoo: addons paths: _NamespacePath(['/Applications/Development/corpitall/odoo-deneme/odoo/addons', '/Users/cumali/Library/Application Support/Odoo/addons/19.0', '/Applications/Development/corpitall/odoo-deneme/addons']) 
+2025-11-13 14:54:18,744 96058 INFO ? odoo: database: odoo@localhost:5432 
+2025-11-13 14:54:19,005 96058 WARNING ? odoo.service.server: 'watchdog' module not installed. Code autoreload feature is disabled 
+2025-11-13 14:54:19,008 96058 INFO ? odoo.service.server: HTTP service (werkzeug) running on 1.0.0.127.in-addr.arpa:8069 
+2025-11-13 14:54:19,036 96058 INFO odoo_db odoo.modules.loading: loading 1 modules... 
+2025-11-13 14:54:19,039 96058 INFO odoo_db odoo.modules.loading: 1 modules loaded in 0.00s, 0 queries (+0 extra) 
+2025-11-13 14:54:19,058 96058 WARNING odoo_db odoo.modules.module_graph: module sale_extra_payment_terms: not installable, skipped 
+2025-11-13 14:54:19,065 96058 INFO odoo_db odoo.modules.loading: loading 55 modules... 
+2025-11-13 14:54:19,420 96058 INFO odoo_db odoo.modules.loading: 55 modules loaded in 0.35s, 0 queries (+0 extra) 
+2025-11-13 14:54:19,488 96058 ERROR odoo_db odoo.modules.loading: Some modules are not loaded, some dependencies or manifest may be missing: ['sale_extra_payment_terms'] 
+2025-11-13 14:54:19,489 96058 INFO odoo_db odoo.modules.loading: Modules loaded. 
+2025-11-13 14:54:19,516 96058 INFO odoo_db odoo.registry: Registry loaded in 0.496s 
+2025-11-13 14:54:30,726 96058 INFO odoo_db odoo.addons.base.models.ir_http: Generating routing map for key None 
+2025-11-13 14:54:30,748 96058 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:54:30] "GET / HTTP/1.1" 303 - 5 0.004 0.020
+2025-11-13 14:54:38,361 96058 WARNING odoo_db odoo.addons.base.models.ir_qweb: Found deprecated directive @t-esc="title or 'Odoo'" in template 184. Replace by @t-out 
+2025-11-13 14:54:38,362 96058 WARNING odoo_db odoo.addons.base.models.ir_qweb: Found deprecated directive @t-esc='request.csrf_token(None)' in template 184. Replace by @t-out 
+2025-11-13 14:54:38,362 96058 WARNING odoo_db odoo.addons.base.models.ir_qweb: Found deprecated directive @t-esc='debug' in template 184. Replace by @t-out 
+2025-11-13 14:54:38,365 96058 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:54:38] "GET /odoo/sales?debug=1 HTTP/1.1" 200 - 92 0.096 0.316
+2025-11-13 14:54:38,573 96058 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:54:38] "GET /web/webclient/load_menus HTTP/1.1" 200 - 15 0.074 0.026
+2025-11-13 14:54:38,682 96058 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:54:38] "GET /web/webclient/translations?hash=2979d23d267007dde8d03c8e2f258c322efa46b4&lang=en_US HTTP/1.1" 200 - 2 0.003 0.032
+2025-11-13 14:54:38,697 96058 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:54:38] "GET /bus/websocket_worker_bundle?v=19.0-2 HTTP/1.1" 304 - 4 0.009 0.028
+2025-11-13 14:54:38,808 96058 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:54:38] "GET /web/image?model=res.users&field=avatar_128&id=2 HTTP/1.1" 304 - 19 0.088 0.015
+2025-11-13 14:54:38,815 96058 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:54:38] "GET /web/manifest.webmanifest HTTP/1.1" 200 - 10 0.060 0.038
+2025-11-13 14:54:38,894 96058 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:54:38] "GET /websocket?version=19.0-2 HTTP/1.1" 101 - 1 0.001 0.073
+2025-11-13 14:54:38,924 96058 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:54:38] "POST /web/dataset/call_kw/res.currency/read#res.currency.read HTTP/1.1" 200 - 9 0.029 0.033
+2025-11-13 14:54:38,934 96058 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:54:38] "POST /mail/data HTTP/1.1" 200 - 31 0.192 0.026
+2025-11-13 14:54:38,939 96058 WARNING odoo_db odoo.addons.base.models.ir_ui_view: View sale_extra_payment_terms.view_order_form_inherit_extra_payment_terms: Full path [sale_extra_payment_terms/views/sale_order_views.xml] cannot be found. 
+2025-11-13 14:54:38,947 96058 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:54:38] "GET /web/image/res.users/2/avatar_128 HTTP/1.1" 304 - 19 0.040 0.024
+2025-11-13 14:54:38,948 96058 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:54:38] "POST /web/dataset/call_kw/sale.order/web_search_read#sale.order.web_search_read HTTP/1.1" 200 - 30 0.128 0.052
+2025-11-13 14:54:39,071 96058 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:54:39] "POST /web/dataset/call_kw/sale.order/get_views#sale.order.get_views HTTP/1.1" 200 - 125 0.204 0.159
+2025-11-13 14:54:39,222 96058 INFO ? odoo.addons.bus.models.bus: Bus.loop listen imbus on db postgres 
+2025-11-13 14:54:40,494 96058 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:54:40] "GET /web/service-worker.js HTTP/1.1" 200 - 1 0.001 0.004
+2025-11-13 14:54:40,703 96058 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:54:40] "POST /web/dataset/call_kw/sale.order/web_search_read#sale.order.web_search_read HTTP/1.1" 200 - 30 0.025 0.014
+2025-11-13 14:55:40,105 1749 INFO ? odoo: Odoo version 19.0 
+2025-11-13 14:55:40,105 1749 INFO ? odoo: Using configuration file at /Applications/Development/corpitall/odoo-deneme/odoo.conf 
+2025-11-13 14:55:40,105 1749 INFO ? odoo: addons paths: _NamespacePath(['/Applications/Development/corpitall/odoo-deneme/odoo/addons', '/Users/cumali/Library/Application Support/Odoo/addons/19.0', '/Applications/Development/corpitall/odoo-deneme/addons']) 
+2025-11-13 14:55:40,105 1749 INFO ? odoo: database: odoo@localhost:5432 
+2025-11-13 14:55:40,341 1749 WARNING ? odoo.service.server: 'watchdog' module not installed. Code autoreload feature is disabled 
+2025-11-13 14:55:40,343 1749 INFO ? odoo.service.server: HTTP service (werkzeug) running on 1.0.0.127.in-addr.arpa:8069 
+2025-11-13 14:55:40,368 1749 INFO odoo_db odoo.modules.loading: loading 1 modules... 
+2025-11-13 14:55:40,371 1749 INFO odoo_db odoo.modules.loading: 1 modules loaded in 0.00s, 0 queries (+0 extra) 
+2025-11-13 14:55:40,379 1749 WARNING odoo_db odoo.modules.module: Missing `license` key in manifest for 'sale_extra_payment_terms', defaulting to LGPL-3 
+2025-11-13 14:55:40,386 1749 INFO odoo_db odoo.modules.loading: loading 56 modules... 
+2025-11-13 14:55:40,709 1749 INFO odoo_db odoo.modules.loading: 56 modules loaded in 0.32s, 0 queries (+0 extra) 
+2025-11-13 14:55:40,774 1749 INFO odoo_db odoo.modules.loading: Modules loaded. 
+2025-11-13 14:55:40,804 1749 INFO odoo_db odoo.registry: Registry loaded in 0.450s 
+2025-11-13 14:55:46,852 1749 INFO odoo_db odoo.addons.base.models.ir_http: Generating routing map for key None 
+2025-11-13 14:55:46,890 1749 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:55:46] "GET /websocket?version=19.0-2 HTTP/1.1" 101 - 6 0.010 0.035
+2025-11-13 14:55:46,923 1749 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 14:55:46] "POST /bus/has_missed_notifications HTTP/1.1" 200 - 2 0.003 0.002
+2025-11-13 14:55:47,268 1749 INFO ? odoo.addons.bus.models.bus: Bus.loop listen imbus on db postgres 
+2025-11-13 15:08:41,043 1749 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) starting 
+2025-11-13 15:08:41,131 1749 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) fully done (#loop 1; done 0; remaining 0; duration 0.09s) 
+2025-11-13 15:08:41,146 1749 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) starting 
+2025-11-13 15:08:41,167 1749 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) fully done (#loop 1; done 0; remaining 0; duration 0.02s) 
+2025-11-13 15:24:42,943 1749 INFO odoo_db odoo.addons.base.models.res_device: User 2 inserts device log (97bYNsft0SgPSN-nmDv_ZSZuLfMUttp_Fcbnk5iM70) 
+2025-11-13 15:32:24,685 1749 INFO odoo_db odoo.addons.base.models.res_device: User 2 inserts device log (97bYNsft0SgPSN-nmDv_ZSZuLfMUttp_Fcbnk5iM70) 
+2025-11-13 15:32:24,841 1749 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 15:32:24] "GET /websocket?version=19.0-2 HTTP/1.1" 101 - 2 0.047 0.211
+2025-11-13 15:32:24,938 1749 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 15:32:24] "POST /bus/has_missed_notifications HTTP/1.1" 200 - 2 0.019 0.024
+2025-11-13 15:34:17,893 1749 WARNING odoo_db odoo.addons.base.models.ir_qweb: Found deprecated directive @t-esc="title or 'Odoo'" in template 184. Replace by @t-out 
+2025-11-13 15:34:17,894 1749 WARNING odoo_db odoo.addons.base.models.ir_qweb: Found deprecated directive @t-esc='request.csrf_token(None)' in template 184. Replace by @t-out 
+2025-11-13 15:34:17,895 1749 WARNING odoo_db odoo.addons.base.models.ir_qweb: Found deprecated directive @t-esc='debug' in template 184. Replace by @t-out 
+2025-11-13 15:34:17,897 1749 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 15:34:17] "GET /odoo/sales?debug=1 HTTP/1.1" 200 - 82 0.062 0.368
+2025-11-13 15:34:18,258 1749 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 15:34:18] "GET /web/webclient/load_menus HTTP/1.1" 200 - 14 0.029 0.029
+2025-11-13 15:34:18,807 1749 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 15:34:18] "GET /web/webclient/translations?hash=2979d23d267007dde8d03c8e2f258c322efa46b4&lang=en_US HTTP/1.1" 200 - 2 0.005 0.013
+2025-11-13 15:34:18,828 1749 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 15:34:18] "GET /bus/websocket_worker_bundle?v=19.0-2 HTTP/1.1" 304 - 4 0.014 0.019
+2025-11-13 15:34:18,887 1749 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 15:34:18] "GET /web/image?model=res.users&field=avatar_128&id=2 HTTP/1.1" 304 - 19 0.017 0.018
+2025-11-13 15:34:18,986 1749 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 15:34:18] "GET /web/manifest.webmanifest HTTP/1.1" 200 - 10 0.021 0.037
+2025-11-13 15:34:18,994 1749 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 15:34:18] "POST /mail/data HTTP/1.1" 200 - 31 0.067 0.026
+2025-11-13 15:34:19,115 1749 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 15:34:19] "GET /websocket?version=19.0-2 HTTP/1.1" 101 - 1 0.002 0.014
+2025-11-13 15:34:19,144 1749 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 15:34:19] "POST /web/dataset/call_kw/res.currency/read#res.currency.read HTTP/1.1" 200 - 9 0.021 0.019
+2025-11-13 15:34:19,151 1749 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 15:34:19] "POST /web/dataset/call_kw/sale.order/web_search_read#sale.order.web_search_read HTTP/1.1" 200 - 30 0.092 0.044
+2025-11-13 15:34:19,175 1749 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 15:34:19] "GET /web/image/res.users/2/avatar_128 HTTP/1.1" 304 - 19 0.029 0.016
+2025-11-13 15:34:19,214 1749 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 15:34:19] "POST /web/dataset/call_kw/sale.order/get_views#sale.order.get_views HTTP/1.1" 200 - 125 0.204 0.153
+2025-11-13 15:34:20,825 1749 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 15:34:20] "GET /web/service-worker.js HTTP/1.1" 200 - 1 0.002 0.005
+2025-11-13 15:34:20,978 1749 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 15:34:20] "POST /web/dataset/call_kw/sale.order/web_read#sale.order.web_read HTTP/1.1" 200 - 90 0.089 0.075
+2025-11-13 15:34:21,176 1749 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 15:34:21] "POST /mail/thread/messages HTTP/1.1" 200 - 24 0.018 0.024
+2025-11-13 15:34:21,208 1749 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 15:34:21] "GET /web/bundle/web.assets_emoji?lang=en_US&debug=1 HTTP/1.1" 200 - 2 0.001 0.004
+2025-11-13 15:34:21,212 1749 INFO odoo_db werkzeug: 127.0.0.1 - - [13/Nov/2025 15:34:21] "POST /mail/data HTTP/1.1" 200 - 51 0.045 0.030
